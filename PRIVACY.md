@@ -9,7 +9,7 @@ Garage Studio is an iPhone game developed by Ali Apaydın.
 - The game needs no account and never asks for your name, email or phone number.
 - Your saved game stays on your phone. It is not sent to the developer.
 - The free version shows Google AdMob ads. The ads are not personalized.
-- The app does not ask to track you across other apps and websites.
+- Apple's tracking request appears before the ad software starts. The game works the same if you decline.
 
 ## Stored on your phone
 
@@ -23,6 +23,8 @@ The free version includes the Google Mobile Ads SDK. According to Google, it may
 - identifiers tied to the device or the app
 - ads shown and how you interact with them
 - crash logs and performance information
+
+**Tracking permission:** The free version shows Apple's tracking request before it starts the ad software. If you allow it, Google can access your device's advertising identifier to measure ads and avoid repeating the same one. If you decline, the advertising identifier is not accessed, and the game and the number of ads stay the same. You can change your choice under Settings → Privacy & Security → Tracking.
 
 Google processes this data to show and measure ads and to improve its software. Google's policy: https://policies.google.com/privacy
 

@@ -9,7 +9,7 @@ Garage Studio, Ali Apaydın tarafından geliştirilen bir iPhone oyunudur.
 - Oyun hesap açmanı istemez; adını, e-postanı veya telefon numaranı sormaz.
 - Oyun kaydın telefonunda durur. Geliştiriciye gönderilmez.
 - Ücretsiz sürümde Google AdMob reklamı gösterilir. Reklamlar kişiselleştirilmez.
-- Uygulama seni başka uygulamalarda ve sitelerde takip etmek için izin istemez.
+- Reklam yazılımı başlamadan önce Apple'ın takip izni penceresi çıkar. Reddetsen de oyun aynı çalışır.
 
 ## Telefonda saklananlar
 
@@ -23,6 +23,8 @@ Oyun kaydın, ses, müzik ve dil tercihlerin, öğretici ilerlemen ve reklamlar 
 - cihaz veya uygulamaya bağlı tanımlayıcılar
 - gösterilen reklamlar ve reklamla etkileşim
 - çökme kayıtları ve performans bilgisi
+
+**Takip izni:** Ücretsiz sürüm, reklam yazılımını başlatmadan önce Apple'ın takip izni penceresini gösterir. İzin verirsen Google cihazının reklam kimliğine erişip reklamları ölçmek ve aynı reklamı sık göstermemek için kullanabilir. Reddedersen reklam kimliğine erişilmez, oyun ve reklam sıklığı değişmez. Kararını Ayarlar → Gizlilik ve Güvenlik → Takip bölümünden değiştirebilirsin.
 
 Bu veriler reklam göstermek, reklamları ölçmek ve yazılımı iyileştirmek için Google tarafından işlenir. Google'ın politikası: https://policies.google.com/privacy
 
