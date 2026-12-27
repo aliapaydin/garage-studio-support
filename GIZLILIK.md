@@ -1,19 +1,27 @@
 # Garage Studio Gizlilik Politikası
 
-Yürürlük tarihi: 26 Aralık 2026
+Yürürlük tarihi: 27 Aralık 2026
 
-Garage Studio, Ali Apaydın tarafından geliştirilen bir iPhone oyunudur.
+Garage Studio, Ali Apaydın tarafından geliştirilen bir iPhone ve iPad oyunudur.
 
 ## Kısaca
 
 - Oyun hesap açmanı istemez; adını, e-postanı veya telefon numaranı sormaz.
-- Oyun kaydın telefonunda durur. Geliştiriciye gönderilmez.
+- Oyun kaydın cihazında ve açıksa kendi iCloud hesabında durur. Geliştiriciye gönderilmez.
 - Ücretsiz sürümde Google AdMob reklamı gösterilir. Reklamlar kişiselleştirilmez.
 - Reklam yazılımı başlamadan önce Apple'ın takip izni penceresi çıkar. Reddetsen de oyun aynı çalışır.
 
-## Telefonda saklananlar
+## Cihazda saklananlar
 
-Oyun kaydın, ses, müzik ve dil tercihlerin, öğretici ilerlemen ve reklamlar arasındaki süre sayacı telefonunda saklanır. Uygulamayı silersen bunlar da silinir. iCloud yedeklemen açıksa Apple bunları kendi yedeğine ekleyebilir.
+Oyun kaydın, ses, müzik ve dil tercihlerin, öğretici ilerlemen ve reklamlar arasındaki süre sayacı cihazında saklanır. Uygulamayı silersen bunlar da silinir. iCloud yedeklemen açıksa Apple bunları kendi yedeğine ekleyebilir.
+
+## iCloud kaydı
+
+iCloud açıksa oyun kaydının bir kopyası, cihaz modeli (örneğin "iPhone") ve kayıt tarihi kendi iCloud hesabında saklanır. Böylece başka bir cihazında kaldığın yerden devam edersin. Geliştirici bu kayda erişemez. Stüdyo → Ayarlar içinden kapatabilirsin.
+
+## Görsel paylaşma
+
+Paylaş düğmesi yalnızca sen seçince bir görsel hazırlar ve Apple'ın paylaşma listesini açar. Görsel, seçtiğin uygulamaya gider. "Görüntüyü Kaydet" dersen iOS, fotoğraflara ekleme izni ister; oyun fotoğraflarını okumaz.
 
 ## Reklamlar
 
@@ -34,7 +42,7 @@ Avrupa Ekonomik Alanı ve Birleşik Krallık gibi bölgelerde ilk açılışta i
 
 ## Game Center
 
-iPhone'unda Game Center'a giriş yaptıysan kazandığın başarımlar Apple'a gönderilir ve Apple hesabında görünür. Geliştirici oyuncu adını saklamaz. Giriş yapmadan da oynayabilirsin.
+Cihazında Game Center'a giriş yaptıysan kazandığın başarımlar ve sıralama puanların Apple'a gönderilir. Puanların, Game Center oyuncu adınla sıralama tablolarında görünebilir. Geliştirici oyuncu adını saklamaz. Giriş yapmadan da oynayabilirsin.
 
 ## Satın alma
 
